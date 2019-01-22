@@ -1,8 +1,9 @@
 # ระบบลาเรียนออนไลน์
 1. [ระบบลาเรียนออนไลน์คืออะไร](#ระบบลาเรียนออนไลน์คืออะไร)
-2. [Slogan](#Slogan)
-3. [Core Service ของระบบคืออะไร](#Core-Service-ของระบบคืออะไร)
-4. [Features List / Business Services](#features-list--business-services)
+2. [ทำไมถึงทำระบบนี้](#ทำไมถึงทำระบบนี้)
+3. [Slogan](#Slogan)
+4. [Core Service ของระบบคืออะไร](#Core-Service-ของระบบคืออะไร)
+5. [Features List / Business Services](#features-list--business-services)
 # ระบบลาเรียนออนไลน์คืออะไร
 ระบบลาเรียนออนไลน์คือระบบที่ช่วยอำนวยความสะดวกให้นักศึกษาสามารถลาเรียนได้จากทุกที่ทุกเวลาโดยนักศึกษาจำเป็นต้องมี internet เพื่อใช้งาน
 # ทำไมถึงทำระบบนี้
