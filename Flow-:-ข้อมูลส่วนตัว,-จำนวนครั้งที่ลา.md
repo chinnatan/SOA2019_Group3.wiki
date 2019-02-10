@@ -1,5 +1,13 @@
 ### รายละเอียดการทำงาน
 ![](https://github.com/chinnatan/SOA2019_Group3/blob/master/markdown-here/workflow/Flow%20-%20%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%95%E0%B8%B1%E0%B8%A7.png)
+### ข้อดี / ข้อเสีย สำหรับการใช้ MySQL
+#### ข้อดี
+- MySQL เป็น relational database ทำให้สามารถใช้ operation ในการ join ตารางของข้อมูลได้
+- MySQL สามารถใช้ foreign key ในการเรียกข้อมูลได้
+- MySQL สามารถจัดการข้อมูลได้ง่ายเพราะข้อมูลมีการจัดเป็นโครงสร้างเรียบร้อยแล้ว
+#### ข้อเสีย
+- MySQL เป็น relational database ซึ่งมีการจัดการข้อมูลแบบเป็นโครงสร้างทำให้ยากต่อการขยายสเกลงานในอนาคต
+- ถ้ามีการใช้ stored procedure เป็นจำนวนมากก็จะกินทรัพยากรเพิ่มขึ้นตามไปด้วยอาจทำให้การดึงข้อมูลล่าช้า
 ### รายละเอียดหน้าจอ
 #### 1.หน้าแรก
 ![](https://github.com/chinnatan/SOA2019_Group3/blob/master/markdown-here/screen/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B9%81%E0%B8%A3%E0%B8%81.jpg)
