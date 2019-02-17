@@ -1,9 +1,9 @@
 ## User Flow
 - ขั้นตอนที่ 1. ไปหน้าเลือกประเภทการลา
 - ขั้นตอนที่ 2. กรอกฟอร์มการลากิจ
-- ขั้นตอนที่ 3. ส่งฟอร์มการลา
-- ขั้นตอนที่ 4. แสดงการส่งใบลาสำเร็จ
-- ขั้นตอนที่ 5. หลังจากการส่งใบลาแล้วจะกลับสู่หน้าสถานะการลา
+- ขั้นตอนที่ 3. แสดงหน้าสถานะการลา
+- ขั้นตอนที่ 4. แสดงรายละเอียดการลา
+
 ***
 ### รายละเอียดการทำงาน
 ![](https://github.com/chinnatan/SOA2019_Group3/blob/master/markdown-here/workflow/Flow%20-%20%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A5%E0%B8%B2.png)
@@ -15,52 +15,6 @@
 #### ข้อเสีย
 - MySQL เป็น relational database ซึ่งมีการจัดการข้อมูลแบบเป็นโครงสร้างทำให้ยากต่อการขยายสเกลงานในอนาคต
 - ถ้ามีการใช้ stored procedure เป็นจำนวนมากก็จะกินทรัพยากรเพิ่มขึ้นตามไปด้วยอาจทำให้การดึงข้อมูลล่าช้า
-
-## Detailed Actions
-- **Action:** กำลังไปหน้าเข้าสู่ระบบ
-  - **Descriptive View**
-    - `Input`: -
-    - `Output`: ฟอร์มกรอกข้อมูลสำหรับการเข้าสู่ระบบ
-  - **Technical View**
-
-| Event | Endpoint URL | Service | Request | Response |
-|---|---|---|---|---|
-|Get login form|`GET /login`|-|-|-|
-***
-- **Action:** เข้าสู่ระบบ
-  - **Descriptive View**
-    - `Input`: ชื่อผู้ใช้และรหัสผ่าน
-    - `Output`: ไปหน้าเลือกประเภทการลา
-  - **Technical View**
-
-| Event | Endpoint URL | Service | Request | Response |
-|---|---|---|---|---|
-|Post login authorize|`POST /auth/login`|User Service|-|-|
-|Get User Information|`GET /user/<user-id>`|User Service|user id|ข้อมูลผู้ใช้งาน|
-***
-- **Action:** กำลังไปหน้าแบบฟอร์มการลากิจ
-  - **Descriptive View**
-    - `Input`: ผู้ใช้ต้องทำการเข้าสู่ระบบแล้ว
-    - `Output`: ฟอร์มกรอกข้อมูลสำหรับการลากิจ
-  - **Technical View**
-
-| Event | Endpoint URL | Service | Request | Response |
-|---|---|---|---|---|
-|Get Personal Leave|`GET /leave/personal`|Leave Service|-|-|
-|Get User Information|`GET /user/<user-id>`|User Service|user id|ข้อมูลผู้ใช้งาน|
-|Get Subjects Information|`GET /subjects`|Subjects Service|-|ข้อมูลรายวิชา|
-***
-- **Action:** ส่งข้อมูล
-  - **Descriptive View**
-    - `Input`: ข้อมูลส่วนตัว, รายละเอียดการลา, จำนวนวันที่ลา, ลาตั้งแต่วันไหนถึงวันไหน
-    - `Output`: หน้าแสดงสถานะการลา
-  - **Technical View**
-
-| Event | Endpoint URL | Service | Request | Response |
-|---|---|---|---|---|
-|Post Sending|`POST /leave/personal/send`|Leave Service|student id|Success/Fail Message|
-|Get Leave Status|`GET /leave/status`|Leave Service|student id|ข้อมูลสถานะการลา|
-***
 
 ### รายละเอียดหน้าจอ
 #### 1.หน้าแรก
