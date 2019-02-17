@@ -44,8 +44,8 @@
 
 | Event | Endpoint URL | Service | Request | Response |
 |---|---|---|---|---|
-|Post login authorize|`POST /++++auth/++++login`|User Service|-|-|
-|Get User Information|`GET /+++++user/+3+++<user-id>`|User Service|user id|ข้อมูลผู้ใช้งาน|
+|Get Leave History|`GET /leave/`|Leave Service|-|-|
+|Get Personal Leave|`GET /leave/<<leave-id>>`|Leave Service|leave id|ข้อมูลการลา|
 ***
 
 ### รายละเอียดหน้าจอ
