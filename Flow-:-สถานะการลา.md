@@ -15,6 +15,39 @@
 #### ข้อเสีย
 - MySQL เป็น relational database ซึ่งมีการจัดการข้อมูลแบบเป็นโครงสร้างทำให้ยากต่อการขยายสเกลงานในอนาคต
 - ถ้ามีการใช้ stored procedure เป็นจำนวนมากก็จะกินทรัพยากรเพิ่มขึ้นตามไปด้วยอาจทำให้การดึงข้อมูลล่าช้า
+## Detailed Actions
+- **Action:** กำลังไปหน้าเข้าสู่ระบบ
+  - **Descriptive View**
+    - `Input`: -
+    - `Output`: ฟอร์มกรอกข้อมูลสำหรับการเข้าสู่ระบบ
+  - **Technical View**
+
+| Event | Endpoint URL | Service | Request | Response |
+|---|---|---|---|---|
+|Get login form|`GET /login`|-|-|-|
+***
+- **Action:** เข้าสู่ระบบ
+  - **Descriptive View**
+    - `Input`: ชื่อผู้ใช้และรหัสผ่าน
+    - `Output`: ไปหน้าเลือกประเภทการลา
+  - **Technical View**
+
+| Event | Endpoint URL | Service | Request | Response |
+|---|---|---|---|---|
+|Post login authorize|`POST /auth/login`|User Service|-|-|
+|Get User Information|`GET /user/<user-id>`|User Service|user id|ข้อมูลผู้ใช้งาน|
+***
+- **Action:** ดึงข้อมูลประวัติการลาของผู้ใช้
+  - **Descriptive View**
+    - `Input`: ชื่อผู้ใช้
+    - `Output`: แสดง ประวัติการลาของผู้ใช้
+  - **Technical View**
+
+| Event | Endpoint URL | Service | Request | Response |
+|---|---|---|---|---|
+|Post login authorize|`POST /++++auth/++++login`|User Service|-|-|
+|Get User Information|`GET /+++++user/+3+++<user-id>`|User Service|user id|ข้อมูลผู้ใช้งาน|
+***
 
 ### รายละเอียดหน้าจอ
 #### 1.หน้าแรก
