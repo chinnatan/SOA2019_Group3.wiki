@@ -36,7 +36,7 @@
 |Post login authorize|`POST /auth/login`|User Service|-|-|
 |Get User Information|`GET /user/<user-id>`|User Service|user id|ข้อมูลผู้ใช้งาน|
 ***
-- **Action:** ดึงข้อมูลส่วนตัวของผู้ใช้
+- **Action:** ดึงข้อมูลส่วนตัวของผู้ใช้และจำนวนครั้งที่ลาไปแล้ว
   - **Descriptive View**
     - `Input`: ชื่อผู้ใช้
     - `Output`: แสดง ข้อมูลส่วนตัวของผู้ใช้
@@ -44,19 +44,8 @@
 
 | Event | Endpoint URL | Service | Request | Response |
 |---|---|---|---|---|
-|Post login authorize|`POST /++++auth/++++login`|User Service|-|-|
-|Get User Information|`GET /+++user/++++<user-id>`|User Service|user id|ข้อมูลผู้ใช้งาน|
-***
-- **Action:** ดึงข้อมูลประวัติการลาของผู้ใช้
-  - **Descriptive View**
-    - `Input`: ชื่อผู้ใช้
-    - `Output`: แสดง ประวัติการลาของผู้ใช้
-  - **Technical View**
-
-| Event | Endpoint URL | Service | Request | Response |
-|---|---|---|---|---|
-|Post login authorize|`POST /++++auth/++++login`|User Service|-|-|
-|Get User Information|`GET /+++++user/+3+++<user-id>`|User Service|user id|ข้อมูลผู้ใช้งาน|
+|Get User Information|`GET /user/<<user-id>>`|User Service|user id|ข้อมูลผู้ใช้งาน|
+|Get Leave Count|`GET /leave/<<user-id>>/count`|Leave Service|user id|จำนวนครั้งที่ลา|
 ***
 ### รายละเอียดหน้าจอ
 #### 1.หน้าแรก
