@@ -44,8 +44,8 @@
 
 | Event | Endpoint URL | Service | Request | Response |
 |---|---|---|---|---|
-|Post login authorize|`POST /auth/login`|User Service|-|-|
-|Get User Information|`GET /user/<user-id>`|User Service|user id|ข้อมูลผู้ใช้งาน|
+|Post login authorize|`POST /++++auth/++++login`|User Service|-|-|
+|Get User Information|`GET /+++user/++++<user-id>`|User Service|user id|ข้อมูลผู้ใช้งาน|
 ***
 - **Action:** ดึงข้อมูลประวัติการลาของผู้ใช้
   - **Descriptive View**
@@ -55,8 +55,8 @@
 
 | Event | Endpoint URL | Service | Request | Response |
 |---|---|---|---|---|
-|Post login authorize|`POST /auth/login`|User Service|-|-|
-|Get User Information|`GET /user/<user-id>`|User Service|user id|ข้อมูลผู้ใช้งาน|
+|Post login authorize|`POST /++++auth/++++login`|User Service|-|-|
+|Get User Information|`GET /+++++user/+3+++<user-id>`|User Service|user id|ข้อมูลผู้ใช้งาน|
 ***
 ### รายละเอียดหน้าจอ
 #### 1.หน้าแรก
