@@ -34,7 +34,7 @@
 | Event | Endpoint URL | Service | Request | Response |
 |---|---|---|---|---|
 |Post login authorize|`POST /auth/login`|User Service|-|-|
-|Get User Information|`GET /user/<user-id>`|User Service|user id|ข้อมูลผู้ใช้งาน|
+|Get User Information|`GET /user`|User Service|user id|ข้อมูลผู้ใช้งาน|
 ***
 - **Action:** กำลังไปหน้าแบบฟอร์มการลาป่วย
   - **Descriptive View**
@@ -45,7 +45,7 @@
 | Event | Endpoint URL | Service | Request | Response |
 |---|---|---|---|---|
 |Get Sick Leave|`GET /leave/sick`|Leave Service|-|-|
-|Get User Information|`GET /user/<user-id>`|User Service|user id|ข้อมูลผู้ใช้งาน|
+|Get User Information|`GET /user`|User Service|user id|ข้อมูลผู้ใช้งาน|
 |Get Subjects Information|`GET /subjects`|Subjects Service|-|ข้อมูลรายวิชา|
 ***
 - **Action:** ส่งข้อมูล
