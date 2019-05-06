@@ -36,7 +36,7 @@
 |Post login authorize|`POST /auth/login`|User Service|-|-|
 |Get User Information|`GET /user`|User Service|user id|ข้อมูลผู้ใช้งาน|
 ***
-- **Action:** ดึงข้อมูลประวัติการลาของผู้ใช้
+- **Action:** ดึงข้อมูลประวัติการลา
   - **Descriptive View**
     - `Input`: ชื่อผู้ใช้
     - `Output`: แสดง ประวัติการลาของผู้ใช้
