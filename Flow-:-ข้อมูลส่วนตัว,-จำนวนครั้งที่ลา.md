@@ -18,7 +18,7 @@
 - **Action:** กำลังไปหน้าเข้าสู่ระบบการใช้งาน
   - **Descriptive View**
     - `Input`: -
-    - `Output`: ฟอร์มกรอกข้อมูลสำหรับการเข้าสู่ระบบ
+    - `Output`: ฟอร์มกรอกข้อมูลสำหรับการเข้าสู่ระบบการใช้งาน
   - **Technical View**
 
 | Event | Endpoint URL | Service | Request | Response |
