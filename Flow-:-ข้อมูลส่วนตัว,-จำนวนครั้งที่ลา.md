@@ -48,7 +48,7 @@
 |Get Leave Count|`GET /leave/<<user-id>>/count`|Leave Service|user id|จำนวนครั้งที่ลา|
 ***
 ### รายละเอียดหน้าจอ
-#### 1.หน้าแรก
+#### 1.หน้าแรก(home)
 ![](https://github.com/chinnatan/SOA2019_Group3/blob/master/markdown-here/screen/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B9%81%E0%B8%A3%E0%B8%81.jpg)
 #### 2.เข้าสู่ระบบ
 ![](https://github.com/chinnatan/SOA2019_Group3/blob/master/markdown-here/screen/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A.jpg)
