@@ -39,7 +39,7 @@
 - **Action:** ดึงข้อมูลประวัติการลา
   - **Descriptive View**
     - `Input`: ชื่อผู้ใช้
-    - `Output`: แสดง ประวัติการลาของผู้ใช้
+    - `Output`: แสดง ประวัติการลา
   - **Technical View**
 
 | Event | Endpoint URL | Service | Request | Response |
