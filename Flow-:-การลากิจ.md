@@ -28,7 +28,7 @@
 - **Action:** เข้าสู่ระบบการใช้งาน
   - **Descriptive View**
     - `Input`: ชื่อผู้ใช้และรหัสผ่าน
-    - `Output`: ไปหน้าเลือกประเภทการลา
+    - `Output`: ไปหน้าประเภทการลา
   - **Technical View**
 
 | Event | Endpoint URL | Service | Request | Response |
