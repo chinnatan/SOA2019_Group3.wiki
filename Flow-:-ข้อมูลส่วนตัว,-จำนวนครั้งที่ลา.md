@@ -39,7 +39,7 @@
 - **Action:** ดึงข้อมูลส่วนตัวของผู้ใช้และจำนวนครั้งที่ลาไปแล้ว
   - **Descriptive View**
     - `Input`: ชื่อผู้ใช้
-    - `Output`: แสดงข้อมูลส่วนตัวของผู้ใช้
+    - `Output`: แสดงข้อมูลส่วนตัว
   - **Technical View**
 
 | Event | Endpoint URL | Service | Request | Response |
