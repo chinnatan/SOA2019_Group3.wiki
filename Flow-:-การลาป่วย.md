@@ -33,7 +33,7 @@
 
 | Event | Endpoint URL | Service | Request | Response |
 |---|---|---|---|---|
-|Post login authorize|`POST /auth/login`|User Service|-|-|
+|Post login authorize|`POST /api/auth/login`|User Service|-|-|
 |Get User Information|`GET /user`|User Service|user id|ข้อมูลผู้ใช้งาน|
 ***
 - **Action:** กำลังไปหน้าแบบฟอร์มการลาป่วย
@@ -44,9 +44,9 @@
 
 | Event | Endpoint URL | Service | Request | Response |
 |---|---|---|---|---|
-|Get Sick Leave|`GET /leave/sick`|Leave Service|-|-|
-|Get User Information|`GET /user`|User Service|user id|ข้อมูลผู้ใช้งาน|
-|Get Subjects Information|`GET /subjects`|Subjects Service|-|ข้อมูลรายวิชา|
+|Get Sick Leave|`GET /api/leave/sick`|Leave Service|-|-|
+|Get User Information|`GET /api/user`|User Service|user id|ข้อมูลผู้ใช้งาน|
+|Get Subjects Information|`GET /api/subject`|Subjects Service|-|ข้อมูลรายวิชา|
 ***
 - **Action:** ส่งข้อมูล
   - **Descriptive View**
@@ -56,7 +56,7 @@
 
 | Event | Endpoint URL | Service | Request | Response |
 |---|---|---|---|---|
-|Post Sending|`POST /leave/sick/send`|Leave Service|student id|Success/Fail Message|
+|Post Sending|`POST /api/leave/sick/send`|Leave Service|student id|Success/Fail Message|
 |Get Leave Status|`GET /leave/status`|Leave Service|student id|ข้อมูลสถานะการลา|
 ***
 ## Prototypes
