@@ -33,8 +33,8 @@
 
 | Event | Endpoint URL | Service | Request | Response |
 |---|---|---|---|---|
-|Post login authorize|`POST /api/auth/login`|User Service|-|-|
-|Get User Information|`GET /api/user`|User Service|user id|ข้อมูลผู้ใช้งาน|
+|Post login authorize|`POST /api/auth/login`|Auth Service|-|-|
+|Get User Information|`GET /api/user/:userid`|User Service|user id|ข้อมูลผู้ใช้งาน|
 ***
 - **Action:** ดึงข้อมูลส่วนตัวของผู้ใช้และจำนวนครั้งที่ลาไปแล้ว
   - **Descriptive View**
@@ -44,8 +44,8 @@
 
 | Event | Endpoint URL | Service | Request | Response |
 |---|---|---|---|---|
-|Get User Information|`GET /api/user`|User Service|user id|ข้อมูลผู้ใช้งาน|
-|Get Leave Count|`GET /api/leave`|Leave Service|user id|จำนวนครั้งที่ลา|
+|Get User Information|`GET /api/user/:userid`|User Service|user id|ข้อมูลผู้ใช้งาน|
+|Get Leave Count|`GET /api/leave/:userid/count`|Leave Service|user id|จำนวนครั้งที่ลา|
 ***
 ### รายละเอียดหน้าจอ
 #### 1.หน้าแรก
