@@ -33,8 +33,8 @@
 
 | Event | Endpoint URL | Service | Request | Response |
 |---|---|---|---|---|
-|Post login authorize|`POST /auth/login`|User Service|-|-|
-|Get User Information|`GET /user`|User Service|user id|ข้อมูลผู้ใช้งาน|
+|Post login authorize|`POST /api/auth/login`|User Service|-|-|
+|Get User Information|`GET /api/user`|User Service|user id|ข้อมูลผู้ใช้งาน|
 ***
 - **Action:** ดึงข้อมูลประวัติการลา
   - **Descriptive View**
@@ -44,8 +44,8 @@
 
 | Event | Endpoint URL | Service | Request | Response |
 |---|---|---|---|---|
-|Get Leave History|`GET /leave/`|Leave Service|-|-|
-|Get Personal Leave|`GET /leave/<<leave-id>>`|Leave Service|leave id|ข้อมูลการลา|
+|Get Leave History|`GET /api/leave`|Leave Service|-|-|
+|Get Personal Leave|`GET /api/leave`|Leave Service|leave id|ข้อมูลการลา|
 ***
 
 ### รายละเอียดหน้าจอ
