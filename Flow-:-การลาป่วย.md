@@ -44,7 +44,7 @@
 
 | Event | Endpoint URL | Service | Request | Response |
 |---|---|---|---|---|
-|Get Sick Leave|`GET /api/leave/sick`|Leave Service|-|-|
+|Get Sick Leave|`GET /api/leave/:leaveid`|Leave Service|-|-|
 |Get User Information|`GET /api/user`|User Service|user id|ข้อมูลผู้ใช้งาน|
 |Get Subjects Information|`GET /api/subject`|Subjects Service|-|ข้อมูลรายวิชา|
 ***
@@ -57,7 +57,7 @@
 | Event | Endpoint URL | Service | Request | Response |
 |---|---|---|---|---|
 |Post Sending|`POST /api/leave/sick/send`|Leave Service|student id|Success/Fail Message|
-|Get Leave Status|`GET /leave/status`|Leave Service|student id|ข้อมูลสถานะการลา|
+|Get Leave Status|`GET /api/leave/:leaveid`|Leave Service|student id|ข้อมูลสถานะการลา|
 ***
 ## Prototypes
 #### 1.หน้าแรก
