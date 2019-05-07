@@ -33,8 +33,8 @@
 
 | Event | Endpoint URL | Service | Request | Response |
 |---|---|---|---|---|
-|Post login authorize|`POST /api/auth/login`|User Service|-|-|
-|Get User Information|`GET /api/user`|User Service|user id|ข้อมูลผู้ใช้งาน|
+|Post login authorize|`POST /api/auth/login`|Auth Service|-|-|
+|Get User Information|`GET /api/user/:userid`|User Service|user id|ข้อมูลผู้ใช้งาน|
 ***
 - **Action:** กำลังไปหน้าแบบฟอร์มการลากิจ
   - **Descriptive View**
@@ -44,9 +44,9 @@
 
 | Event | Endpoint URL | Service | Request | Response |
 |---|---|---|---|---|
-|Get Personal Leave|`POST /api/leave/personal`|Leave Service|-|-|
-|Get User Information|`GET /api/user`|User Service|user id|ข้อมูลผู้ใช้งาน|
-|Get Subjects Information|`GET /api/subject`|Subjects Service|-|ข้อมูลรายวิชา|
+|Get Leave|`GET /leave/`|-|-|-|
+|Get User Information|`GET /api/user/:userid`|User Service|user id|ข้อมูลผู้ใช้งาน|
+|Get Subjects Information|`GET /api/subject/user/:userid`|Subjects Service|user id|ข้อมูลรายวิชา|
 ***
 - **Action:** ส่งข้อมูล
   - **Descriptive View**
@@ -56,8 +56,8 @@
 
 | Event | Endpoint URL | Service | Request | Response |
 |---|---|---|---|---|
-|Post Sending|`POST /api/leave/personal/send`|Leave Service|student id|Success/Fail Message|
-|Get Leave Status|`GET /leave/status`|Leave Service|student id|ข้อมูลสถานะการลา|
+|Post Sending|`POST /api/leave/personal/send`|Leave Service|user id|Success/Fail Message|
+|Get Leave Status|`GET /leave/user/:userid/status`|Leave Service|user id|ข้อมูลสถานะการลา|
 ***
 ## Prototypes
 #### 1.หน้าแรก
